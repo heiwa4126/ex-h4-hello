@@ -15,9 +15,9 @@ requires-dist = [{ name = "h4-hello", specifier = ">=0.1.15" }]
 
 [[package]]
 name = "h4-hello"
-version = "0.1.15"
+version = "0.1.16"
 source = { registry = "https://pypi.org/simple" }
-sdist = { url = "https://files.pythonhosted.org/packages/10/88/1e3fa18e1d54062038065351ad15467aedc549107fe4cae272f3dec0111b/h4_hello-0.1.15.tar.gz", hash = "sha256:554d54b008285e26cc796823ff58b32d591dcd45d4fb8c9e749f0fc57afc6af3", size = 3496, upload-time = "2026-10-09T00:54:06.704Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/d2/ca/4f0003243d01e7a7348d3b87cf666acbe307a8df1c48e5f756574000902d/h4_hello-0.1.16.tar.gz", hash = "sha256:9496b9a49be3fe558e92b5b2f01b174f8241131d686b7cb0c8a1379d06ecbf59", size = 3783, upload-time = "2026-10-29T04:45:08.155Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/bf/c1/87f077c95f951b6bb46a15d7aa3abfd42ff40610a0a6dfe2d38f6b6749e5/h4_hello-0.1.15-py3-none-any.whl", hash = "sha256:248624d226b4edb3a5afaf4aeaa9542a67b985249db08ad6063aeee02cf7b218", size = 4182, upload-time = "2026-10-09T00:54:05.251Z" },
+    { url = "https://files.pythonhosted.org/packages/27/98/a2dd7b6ee503a7397d9731e3d1ec0807590b6e02c6e4f2fb4bfdc506d503/h4_hello-0.1.16-py3-none-any.whl", hash = "sha256:308769df5d1a32ad12d23452b748c66b6eccae2d69c33a5ac00d2cbf4e12439a", size = 4543, upload-time = "2026-10-29T04:45:06.845Z" },
 ]
